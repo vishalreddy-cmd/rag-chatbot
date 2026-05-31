@@ -4,39 +4,487 @@
         "expected": "Senior Data Analyst"
     },
     {
-        "question": "Where does Vishal work?",
+        "question": "Where does Vishal currently work?",
         "expected": "FedEx"
     },
     {
-        "question": "What LLM did Vishal use?",
-        "expected": "LLaMA 3.1"
+        "question": "How long has Vishal been at FedEx?",
+        "expected": "2 years"
     },
     {
-        "question": "What vector database did Vishal use?",
-        "expected": "FAISS"
+        "question": "How many years of total experience does Vishal have?",
+        "expected": "7+"
     },
     {
-        "question": "What is Vishal's F1 score on the RAG chatbot?",
-        "expected": "0.70"
+        "question": "Where is Vishal based?",
+        "expected": "Memphis Tennessee"
     },
     {
-        "question": "What framework did Vishal use to build the chatbot?",
-        "expected": "LangChain"
+        "question": "Is Vishal authorized to work in the United States?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Is Vishal open to remote work?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Is Vishal open to hybrid work?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Is Vishal open to onsite work?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Is Vishal open to relocation?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Is Vishal actively looking for a new role?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Is Vishal available immediately?",
+        "expected": "Yes"
     },
     {
         "question": "What roles is Vishal looking for?",
-        "expected": "Data Science and AI roles"
+        "expected": "Data Science AI and Machine Learning roles"
     },
     {
-        "question": "What is Vishal's primary programming language?",
-        "expected": "SQL"
+        "question": "What is Vishal's email?",
+        "expected": "imvishalreddy@gmail.com"
     },
     {
-        "question": "What platform does Vishal use for databases?",
-        "expected": "Databricks"
+        "question": "What is Vishal's LinkedIn?",
+        "expected": "linkedin.com/in/vishalreddydonthiri"
     },
     {
-        "question": "How many years of experience does Vishal have at FedEx?",
-        "expected": "2 years"
+        "question": "What is Vishal's GitHub?",
+        "expected": "github.com/vishalreddy-cmd"
+    },
+    {
+        "question": "What is Vishal's highest level of education?",
+        "expected": "Master of Science in Business Analytics"
+    },
+    {
+        "question": "Where did Vishal complete his master's degree?",
+        "expected": "University of Colorado"
+    },
+    {
+        "question": "What is Vishal's bachelor's degree in?",
+        "expected": "Computer Science and Engineering"
+    },
+    {
+        "question": "Where did Vishal complete his bachelor's degree?",
+        "expected": "JNTU"
+    },
+
+    {
+        "question": "Should I hire Vishal?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Should I interview Vishal?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Is Vishal a good fit for a Data Science role?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Is Vishal a good fit for an AI Engineer role?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Is Vishal a good fit for a Machine Learning Engineer role?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Is Vishal a good fit for a Solutions Engineer role?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Is Vishal a good fit for a Data Analytics role?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Does Vishal have the skills for an AI role?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Does Vishal have production ML experience?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Does Vishal have enterprise scale experience?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Does Vishal have experience driving business impact with ML?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Is Vishal a strong candidate for any AI or ML role?",
+        "expected": "Yes"
+    },
+
+    {
+        "question": "Does Vishal know Python?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Does Vishal know SQL?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Does Vishal know PyTorch?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Does Vishal know PySpark?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Does Vishal know LangChain?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Does Vishal know FAISS?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Does Vishal know Scikit-learn?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Does Vishal know Pandas?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Does Vishal know Tableau?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Does Vishal know Power BI?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Does Vishal know Azure?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Does Vishal know Azure Databricks?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Does Vishal know Azure ML?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Does Vishal know GCP?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Does Vishal know AWS?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Does Vishal know Salesforce Data Cloud?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Does Vishal know Snowflake?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Does Vishal know Next.js?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Does Vishal know Firebase?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Does Vishal have deep learning experience?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Does Vishal have machine learning experience?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Does Vishal have RAG experience?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Does Vishal have LLM experience?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Does Vishal have recommendation system experience?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Does Vishal have churn prediction experience?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Does Vishal have A/B testing experience?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Does Vishal have experimentation framework experience?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Does Vishal have vector search experience?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Does Vishal have semantic search experience?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Does Vishal have prompt engineering experience?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Does Vishal have cloud deployment experience?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Does Vishal have MLOps experience?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Does Vishal have full stack development experience?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Does Vishal have experience with large datasets?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Does Vishal have experience with ML pipelines at scale?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Does Vishal have experience building PoCs?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Does Vishal have experience deploying AI solutions at scale?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Does Vishal have experience with class imbalance in ML models?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Does Vishal have experience with feature engineering?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Does Vishal have experience with model evaluation?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Does Vishal have experience with ETL pipelines?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Does Vishal have experience with data validation?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Does Vishal have experience with neural networks?",
+        "expected": "Yes"
+    },
+
+    {
+        "question": "What is Vishal's most impressive project?",
+        "expected": "Deep learning churn prediction pipeline on 3M+ FedEx customers achieving AUC-ROC of 0.916 F1 of 0.885 and 96% recall tied to $50M+ in annual reactivation revenue"
+    },
+    {
+        "question": "What AI projects has Vishal built?",
+        "expected": "RAG chatbot using LangChain LLaMA 3.1 and FAISS and a deep learning churn prediction system using PyTorch on Azure Databricks"
+    },
+    {
+        "question": "What is the live demo link for Vishal's chatbot?",
+        "expected": "rag-chatbot-me.streamlit.app"
+    },
+    {
+        "question": "What metrics did Vishal achieve on the RAG chatbot?",
+        "expected": "0.97 F1 and 0.90 Exact Match"
+    },
+    {
+        "question": "What metrics did Vishal achieve on the churn model?",
+        "expected": "AUC-ROC 0.916 F1 0.885 and 96% recall"
+    },
+    {
+        "question": "What revenue impact has Vishal driven overall?",
+        "expected": "$50M+ in reactivation revenue and $30M+ in incremental revenue"
+    },
+    {
+        "question": "What business impact has Vishal had overall?",
+        "expected": "$50M+ reactivation revenue $30M+ incremental revenue 20% engagement increase and 43% CTR improvement"
+    },
+    {
+        "question": "What engagement improvements has Vishal driven overall?",
+        "expected": "20% at FedEx and 15% at 2K Games"
+    },
+    {
+        "question": "What retention improvements has Vishal driven overall?",
+        "expected": "12% at 2K Games"
+    },
+    {
+        "question": "What sales growth has Vishal driven overall?",
+        "expected": "7% at 2K Games"
+    },
+    {
+        "question": "What reporting improvements has Vishal driven overall?",
+        "expected": "Replaced 5-day manual cycle with same-day dashboards at FedEx and reduced ad-hoc requests by 30% at Softdatas"
+    },
+    {
+        "question": "What scale of data has Vishal worked with overall?",
+        "expected": "100M+ enterprise records 3M+ customer datasets and 10M+ transactional records"
+    },
+    {
+        "question": "What targeting improvements has Vishal driven overall?",
+        "expected": "13% at Softdatas"
+    },
+    {
+        "question": "What problem did Vishal solve at FedEx with the churn model?",
+        "expected": "Replaced rule-based SQL churn segmentation with deep learning model tied to $50M+ reactivation revenue"
+    },
+    {
+        "question": "What is Dotball?",
+        "expected": "Full-stack IPL fantasy cricket web application built with Next.js and Firebase deployed on Vercel"
+    },
+    {
+        "question": "Why did Vishal choose LLaMA over GPT-4?",
+        "expected": "Full data privacy zero API cost and local inference control"
+    },
+    {
+        "question": "What is RFM?",
+        "expected": "Recency Frequency and Monetary"
+    },
+    {
+        "question": "What is RAG?",
+        "expected": "Retrieval Augmented Generation"
+    },
+    {
+        "question": "What is FAISS?",
+        "expected": "Facebook AI Similarity Search"
+    },
+    {
+        "question": "What industries has Vishal worked in?",
+        "expected": "Logistics gaming enterprise software and data services"
+    },
+    {
+        "question": "What types of ML models has Vishal built overall?",
+        "expected": "Deep learning churn prediction RAG pipelines recommendation systems and behavioral segmentation models"
+    },
+    {
+        "question": "What cloud platforms has Vishal worked with overall?",
+        "expected": "Azure Databricks Azure ML GCP BigQuery and AWS"
+    },
+    {
+        "question": "Where has Vishal worked throughout his career?",
+        "expected": "FedEx Softdatas 2K Games and ValueMomentum"
+    },
+    {
+        "question": "What was Vishal's progression throughout his career?",
+        "expected": "Product Analyst to Data Scientist to Data Analyst II to Senior Data Analyst"
+    },
+    {
+        "question": "What is the most recent company Vishal worked at before FedEx?",
+        "expected": "Softdatas"
+    },
+
+    {
+        "question": "Does Vishal have leadership experience?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Has Vishal worked cross-functionally?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Has Vishal delivered technical presentations?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Is Vishal a self starter?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Does Vishal continuously learn and build?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Can Vishal communicate technical concepts to non-technical stakeholders?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Does Vishal take ownership of his work?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Is Vishal results driven?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Does Vishal have experience working with stakeholders?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Does Vishal have experience translating data insights into business decisions?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Is Vishal collaborative?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Does Vishal have a growth mindset?",
+        "expected": "Yes"
+    },
+    {
+        "question": "What is Vishal passionate about?",
+        "expected": "AI machine learning and building production systems"
+    },
+    {
+        "question": "Does Vishal build things outside of work?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Is Vishal curious and innovative?",
+        "expected": "Yes"
+    },
+    {
+        "question": "How does Vishal handle ambiguity?",
+        "expected": "By defining frameworks and roadmaps from scratch"
+    },
+    {
+        "question": "Has Vishal ever defined strategy from scratch?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Does Vishal have experience mentoring or influencing others?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Is Vishal detail oriented?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Does Vishal have experience working under pressure?",
+        "expected": "Yes"
+    },
+    {
+        "question": "Has Vishal worked in both technical and business facing roles?",
+        "expected": "Yes"
     }
 ]
