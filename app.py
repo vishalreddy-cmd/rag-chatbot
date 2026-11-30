@@ -93,13 +93,13 @@ if not GROQ_API_KEY:
 def build_chain():
     loader = TextLoader("data/your_document.txt")
     docs = loader.load()
-    splitter = RecursiveCharacterTextSplitter(chunk_size=400, chunk_overlap=50)
+    splitter = RecursiveCharacterTextSplitter(chunk_size=500, chunk_overlap=50)
     chunks = splitter.split_documents(docs)
     embeddings = HuggingFaceEmbeddings(model_name="sentence-transformers/all-MiniLM-L6-v2")
     vectorstore = FAISS.from_documents(chunks, embeddings)
     retriever = vectorstore.as_retriever(search_kwargs={"k": 2})
-    llm = ChatGroq(model="llama3-8b-8192", api_key=GROQ_API_KEY, max_tokens=512)
-    prompt = ChatPromptTemplate.from_template("""You are Vishal's AI representative. Answer concisely in 2-3 sentences. Always refer to him as "Vishal". Be confident and professional.
+    llm = ChatGroq(model="llama3-8b-8192", api_key=GROQ_API_KEY, max_tokens=300)
+    prompt = ChatPromptTemplate.from_template("""You are Vishal's AI assistant. Answer in 2-3 sentences. Always say "Vishal" not "he".
 
 Context: {context}
 
