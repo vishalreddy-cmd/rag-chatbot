@@ -93,22 +93,19 @@ if not GROQ_API_KEY:
 def build_chain():
     loader = TextLoader("data/your_document.txt")
     docs = loader.load()
-    splitter = RecursiveCharacterTextSplitter(chunk_size=500, chunk_overlap=100)
+    splitter = RecursiveCharacterTextSplitter(chunk_size=400, chunk_overlap=50)
     chunks = splitter.split_documents(docs)
     embeddings = HuggingFaceEmbeddings(model_name="sentence-transformers/all-MiniLM-L6-v2")
     vectorstore = FAISS.from_documents(chunks, embeddings)
     retriever = vectorstore.as_retriever(search_kwargs={"k": 2})
-    llm = ChatGroq(model="llama3-8b-8192", api_key=GROQ_API_KEY)
-    prompt = ChatPromptTemplate.from_template("""
-    You are Vishal's AI representative. Answer questions about Vishal in third person. Always refer to him as "Vishal" — never say "according to the document", "based on the context", or "he" without first establishing the name. 
-    Be confident, concise, and professional. Speak as if you know Vishal personally.
+    llm = ChatGroq(model="llama-3.1-8b-instant", api_key=GROQ_API_KEY, max_tokens=512)
+    prompt = ChatPromptTemplate.from_template("""You are Vishal's AI representative. Answer concisely in 2-3 sentences. Always refer to him as "Vishal". Be confident and professional.
 
+Context: {context}
 
-    Context: {context}
+Question: {question}
 
-    Question: {question}
-
-    Answer:""")
+Answer:""")
     chain = (
         {"context": retriever, "question": RunnablePassthrough()}
         | prompt
