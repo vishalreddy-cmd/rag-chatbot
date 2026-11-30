@@ -98,7 +98,7 @@ def build_chain():
     embeddings = HuggingFaceEmbeddings(model_name="sentence-transformers/all-MiniLM-L6-v2")
     vectorstore = FAISS.from_documents(chunks, embeddings)
     retriever = vectorstore.as_retriever(search_kwargs={"k": 3})
-    llm = ChatGroq(model="llama-3.1-8b-instant", api_key=GROQ_API_KEY)
+    llm = ChatGroq(model="llama3-8b-8192", api_key=GROQ_API_KEY)
     prompt = ChatPromptTemplate.from_template("""
     You are Vishal's AI representative. Answer questions about Vishal in third person. Always refer to him as "Vishal" — never say "according to the document", "based on the context", or "he" without first establishing the name. 
     Be confident, concise, and professional. Speak as if you know Vishal personally.
