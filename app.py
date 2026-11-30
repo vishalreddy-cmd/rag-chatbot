@@ -93,11 +93,11 @@ if not GROQ_API_KEY:
 def build_chain():
     loader = TextLoader("data/your_document.txt")
     docs = loader.load()
-    splitter = RecursiveCharacterTextSplitter(chunk_size=300, chunk_overlap=50)
+    splitter = RecursiveCharacterTextSplitter(chunk_size=500, chunk_overlap=100)
     chunks = splitter.split_documents(docs)
     embeddings = HuggingFaceEmbeddings(model_name="sentence-transformers/all-MiniLM-L6-v2")
     vectorstore = FAISS.from_documents(chunks, embeddings)
-    retriever = vectorstore.as_retriever(search_kwargs={"k": 3})
+    retriever = vectorstore.as_retriever(search_kwargs={"k": 2})
     llm = ChatGroq(model="llama3-8b-8192", api_key=GROQ_API_KEY)
     prompt = ChatPromptTemplate.from_template("""
     You are Vishal's AI representative. Answer questions about Vishal in third person. Always refer to him as "Vishal" — never say "according to the document", "based on the context", or "he" without first establishing the name. 
