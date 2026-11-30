@@ -1,76 +1,71 @@
 PERSONAL
-Vishal is a Senior Data Analyst at FedEx with 2 years of experience.
-Vishal works at FedEx.
+Vishal is a Senior Data Analyst at FedEx with 2 years of experience in the role.
 Vishal has 7+ years of total experience across data science, data analytics, machine learning, deep learning, and AI engineering.
 Vishal is based in Memphis, Tennessee and is authorized to work in the United States.
 Vishal is open to Data Science, Data Analytics, AI Engineer, and Machine Learning Engineer roles.
 Vishal is open to remote, hybrid, and onsite opportunities.
 Vishal is open to relocation for the right opportunity.
 Vishal is actively interviewing and available immediately.
-Vishal is a good fit for Solutions Engineer roles due to his PoC building, cloud deployment, and technical presentation experience.
+Vishal is a strong fit for Solutions Engineer roles due to his PoC building, cloud deployment, and technical presentation experience.
 
 CONTACT
-Vishal's email is imvishalreddy@gmail.com.
+Vishal's email is vishalreddydonthiri0803@gmail.com.
 Vishal's LinkedIn is linkedin.com/in/vishalreddydonthiri.
 Vishal's GitHub is github.com/vishalreddy-cmd.
-The live demo link for Vishal's chatbot is rag-chatbot-me.streamlit.app.
+The live demo link for Vishal's RAG chatbot is rag-chatbot-me.streamlit.app.
 
 EDUCATION
-Vishal has a Master of Science in Business Analytics from the University of Colorado, graduated 2022.
+Vishal has a Master of Science in Business Analytics from the University of Colorado Denver, graduated 2022.
 Vishal has a Bachelor of Technology in Computer Science and Engineering from JNTU, graduated 2017.
 
 SKILLS
-Vishal's primary programming language is SQL.
+Vishal's primary language is SQL with 5+ years of experience.
 Vishal uses Python for machine learning, deep learning, and data science projects.
 Vishal's Python libraries include PyTorch, PySpark, Pandas, NumPy, Scikit-learn, LangChain, and Sentence-Transformers.
 Vishal knows FAISS for vector search and semantic retrieval.
 Vishal uses Azure Databricks and Microsoft Azure as his primary cloud platforms.
-Vishal has experience with Azure Data Factory, Azure ML, and AWS.
-Vishal knows GCP and is currently supporting a migration to GCP BigQuery.
+Vishal has experience with AWS, GCP, and is supporting a migration to GCP BigQuery at FedEx.
 Vishal knows Salesforce Data Cloud and Snowflake.
 Vishal's BI tools include Tableau and Power BI.
-Vishal has full stack development experience using Next.js and Firebase.
-Vishal has MLOps experience building and deploying end-to-end ML pipelines on Azure Databricks using PySpark, PyTorch, and Scikit-learn.
-Vishal has prompt engineering experience building RAG pipelines with LangChain and LLaMA 3.1.
+Vishal has MLOps experience building and deploying end-to-end ML pipelines including model lifecycle management, monitoring, and observability.
+Vishal has prompt engineering and RAG pipeline experience using LangChain and LLaMA 3.1.
+Vishal has experience with agentic workflows and agent-based LLM pipelines on Azure Databricks.
 Vishal has ETL pipeline experience using Azure Data Factory and Databricks.
 Vishal has experience with A/B testing, T-tests, Z-tests, and controlled experiments.
-Vishal has data validation experience designing SQL-based frameworks across 10M+ transactional records.
+Vishal has time-series modeling and clustering experience applied to behavioral and workforce datasets.
+Vishal has evaluation framework experience for LLM outputs including scoring rubrics and QA benchmarks.
+Vishal has HCM and workforce analytics experience working with 150M+ workforce records.
+Vishal has full stack development experience using Next.js and Firebase.
 
-WORK EXPERIENCE - FEDEX
+WORK EXPERIENCE - FEDEX (CURRENT ROLE)
 Vishal is currently a Senior Data Analyst at FedEx working there since April 2024.
-Vishal owned the analytics roadmap for reporting, defining and socializing 15+ KPI standards adopted by executive and cross-functional stakeholders.
-Vishal architected a unified analytics layer in Tableau ingesting 100M+ enterprise records via SQL across marketing, product, and CRM systems.
-Vishal replaced a 5-day manual reporting cycle with same-day self-serve dashboards at FedEx.
-Vishal designed Python and SQL-based behavioral segmentation and A/B testing frameworks increasing engagement by 20% and click-through rates by 43%.
-Vishal built ROI analysis frameworks that drove $30M+ in incremental revenue at FedEx.
-Vishal delivered technical findings and performance analyses to executive leadership at FedEx on a monthly cadence.
-Vishal has defined strategy from scratch by owning and building the analytics roadmap at FedEx from the ground up.
-Vishal has leadership experience socializing 15+ KPI standards across executive and cross-functional stakeholders at FedEx.
-Vishal is supporting an enterprise-scale cloud migration from Azure Databricks to GCP BigQuery at FedEx.
+Vishal deployed generative AI and agentic workflows to analyze 150M+ workforce records across 6 programs, with outputs adopted by program leads on AWS and Azure driving $50M+ in revenue.
+Vishal designed evaluation frameworks for LLM outputs used by 6 program teams, mentoring junior analysts on measurement best practices and presenting findings to senior leadership.
+Vishal diagnosed a data quality failure across 150M+ workforce records causing mis-targeted campaigns, correcting data accuracy from 78% to 91% and preventing downstream reporting errors.
+Vishal established ML monitoring frameworks adopted by 3 teams, applying scoring rubrics to track production model quality across 150M+ records and reducing manual validation by 20%.
+Vishal owned end-to-end ML pipeline from design to deployment across 5M+ SMB records using Python and PySpark, achieving AUC-ROC 0.91 and catching a CRM data issue post-launch.
+Vishal built agentic LLM pipelines on Azure Databricks adopted by ops teams to surface friction in workforce contacts, compressing manual insight cycles by 60% across 6 programs.
+Vishal applied statistical modeling and A/B experimentation to quantify feature impact on customer journeys, communicating results to program leads that grew revenue from $4M to $10M.
+Vishal has driven $50M+ in revenue impact through production ML and AI systems at FedEx.
 
-FEDEX CHURN MODEL
-Vishal's most impressive project is the deep learning churn prediction pipeline on 3M+ FedEx customers achieving AUC-ROC of 0.916, F1 of 0.885, and 96% recall tied to $50M+ in annual reactivation revenue.
-Vishal architected an end-to-end PyTorch deep learning churn prediction pipeline on 3M+ FedEx customers across 6 global regions on Azure Databricks.
-The churn model achieved AUC-ROC of 0.916, F1 score of 0.885, and 96% recall on 598K held-out customers.
-Vishal engineered 15 RFM behavioral features from 2 years of raw shipment data for the churn model.
-Vishal has feature engineering experience having engineered 15 RFM behavioral features from raw shipment data.
-Vishal trained a 4-layer neural network with BatchNorm, Dropout regularization, and BCEWithLogitsLoss weighted for class imbalance.
-Vishal has experience handling class imbalance using weighted BCEWithLogitsLoss and threshold optimization.
-Vishal designed the full ML pipeline using PySpark, Pandas, Scikit-learn, and PyTorch.
-Vishal optimized the decision threshold from 0.5 to 0.0004 via precision-recall curve analysis.
-The churn model correctly flagged 268,649 at-risk customers replacing rule-based SQL segmentation tied to $50M+ in annual reactivation revenue.
-Vishal is detail oriented and identified and resolved target leakage in the churn model.
-Vishal has worked under pressure delivering high stakes ML systems supporting $50M+ revenue decisions and executive quarterly planning at FedEx.
+FEDEX ML MODEL
+Vishal built and deployed a production machine learning churn model across 5M+ SMB customers using Python, PySpark, and XGBoost.
+The model achieved AUC-ROC of 0.91 and 50% recall on a held-out test set.
+Vishal engineered 15 RFM behavioral features from raw shipment data for the churn model.
+Vishal identified and resolved a CRM data sync lag issue post-launch, demonstrating post-deployment ownership.
+The model was used daily by CS ops and sales teams to prioritize at-risk customers.
+Vishal has experience handling class imbalance and threshold optimization on production ML models.
 
 WORK EXPERIENCE - SOFTDATAS
 Vishal worked as a Data Analyst II at Softdatas from June 2023 to March 2024.
-Vishal built and maintained scalable Tableau dashboards tracking operational KPIs across 5+ business units, reducing ad-hoc reporting requests by 30%.
-Vishal integrated multi-source datasets into a unified segmentation layer, improving targeting accuracy by 13%.
+Vishal engineered scalable SQL and Python data pipelines used across 5+ business units, influencing upstream KPI definitions and improving targeting accuracy by 13% for downstream teams.
+Vishal developed Tableau and Power BI dashboards tracking 15+ KPIs adopted for self-service reporting across 5 teams, cutting ad-hoc requests by 40% and enabling leadership visibility.
+Vishal diagnosed recurring data failures across 150M+ records impacting reporting accuracy, rebuilding SQL pipelines with automated quality checks and lifting data accuracy to 91%.
 
 WORK EXPERIENCE - 2K GAMES
 Vishal worked as a Data Scientist at 2K Games from August 2022 to April 2023.
-Vishal built Azure ML recommendation models improving customer retention by 12% through personalized content delivery.
-Vishal designed and deployed controlled experimentation frameworks including A/B tests, T-tests, and Z-tests driving 7% sales growth.
+Vishal developed time-series and clustering models on 10M+ player records adopted by product teams, detecting post-launch behavioral shifts and improving retention by 12%.
+Vishal designed A/B tests and post-launch evaluations to quantify feature impact on player lifecycle outcomes, with results adopted by product leadership and driving 7% sales growth.
 Vishal analyzed product usage and behavioral event data using Python to increase customer engagement by 15%.
 
 WORK EXPERIENCE - VALUEMOMENTUM
@@ -79,68 +74,94 @@ Vishal designed SQL-based data validation frameworks across 10M+ transactional r
 Vishal partnered with product teams to define and refine 10+ features using usage analytics raising adoption by 12%.
 
 RAG CHATBOT PROJECT
-Vishal built a production-grade RAG chatbot using LangChain, LLaMA 3.1, and FAISS.
+Vishal built a production-grade RAG chatbot using LangChain, LLaMA 3.1, and FAISS deployed live at rag-chatbot-me.streamlit.app.
 The chatbot enables contextual knowledge-grounded conversations over custom documents.
-Vishal achieved an F1 score of 0.97 and Exact Match of 0.90 on a custom QA evaluation benchmark.
-Vishal built a custom Python evaluation framework from scratch to measure F1 and Exact Match scores.
+Vishal achieved F1 score of 0.97 on a custom 130-question QA evaluation benchmark.
+Vishal built the evaluation framework from scratch to measure F1 and Exact Match scores.
 Vishal used Groq API to run LLaMA 3.1 without GPU requirements.
 Vishal used sentence-transformers with all-MiniLM-L6-v2 for embeddings.
 Vishal used FAISS for vector storage and semantic retrieval.
 Vishal used LangChain for orchestration and prompt engineering.
-The chatbot is deployed live via Streamlit at rag-chatbot-me.streamlit.app.
 Vishal chose LLaMA 3.1 over GPT-4 and Claude for full data privacy, zero API cost, and local inference control.
+Vishal architected a production RAG pipeline on Databricks adopted by 6 program teams, using synthetic data generation to reduce manual analysis cycles by 60% across engagement programs.
+
+ENTERPRISE LLM PIPELINE PROJECT
+Vishal architected an enterprise LLM pipeline with retrieval-augmented generation, structured context injection, and synthetic data generation.
+The pipeline was adopted by 6 program teams and reduced manual analysis cycles by 60%.
+Vishal used Azure Databricks as the deployment platform for the enterprise LLM pipeline.
 
 SEMANTIC SEARCH ENGINE PROJECT
 Vishal engineered an AI-driven knowledge retrieval backend using FAISS vector search.
 The semantic search engine improved retrieval precision by 80% and reduced duplicate responses by 45%.
 
 DOTBALL PROJECT
-Vishal built Dotball, a full-stack IPL fantasy cricket web application.
-Dotball was built using Next.js and Firebase.
-Dotball features real-time Google authentication and phone number authentication.
-Dotball includes squad management, live leaderboards, and group competitions.
+Vishal built Dotball, a full-stack IPL fantasy cricket web application using Next.js and Firebase.
+Dotball features real-time Google authentication, phone number authentication, squad management, live leaderboards, and group competitions.
 Dotball was deployed on Vercel with a public URL.
 Vishal handled the full stack including frontend, backend, authentication, and deployment for Dotball.
 
 OVERALL IMPACT
-Vishal has driven $50M+ in annual reactivation revenue through the churn model at FedEx.
-Vishal has driven $30M+ in incremental revenue through ROI frameworks at FedEx.
-Vishal improved engagement by 20% at FedEx and 15% at 2K Games.
-Vishal improved customer retention by 12% at 2K Games through Azure ML recommendation models.
+Vishal has driven $50M+ in revenue through production ML and AI systems at FedEx.
+Vishal grew customer journey revenue from $4M to $10M through A/B experimentation and statistical modeling.
+Vishal improved data accuracy from 78% to 91% by diagnosing and fixing production data failures.
+Vishal reduced manual insight cycles by 60% through agentic LLM pipelines.
+Vishal improved customer retention by 12% at 2K Games through time-series and clustering models.
 Vishal drove 7% sales growth at 2K Games through controlled experimentation frameworks.
-Vishal replaced a 5-day manual reporting cycle with same-day self-serve dashboards at FedEx.
-Vishal reduced ad-hoc reporting requests by 30% at Softdatas.
 Vishal improved targeting accuracy by 13% at Softdatas.
-Vishal improved click-through rates by 43% at FedEx.
-Vishal has worked with 100M+ enterprise records at FedEx, 3M+ customer datasets for churn prediction, and 10M+ transactional records at ValueMomentum.
+Vishal cut ad-hoc reporting requests by 40% through self-service dashboards.
+Vishal has worked with 150M+ workforce records at FedEx, 5M+ SMB customers for churn prediction, 10M+ player records at 2K Games, and 10M+ transactional records at ValueMomentum.
+
+CANONICAL METRICS (VERIFIED)
+AUC-ROC: 0.91 on the SMB churn model across 5M+ customers.
+Recall: 50% on the churn model held-out test set.
+F1: 0.97 on the 130-question RAG chatbot evaluation benchmark.
+Accuracy improvement: 78% to 91% after diagnosing and fixing a production data quality failure.
+Revenue impact: $50M+ driven through ML and AI systems at FedEx.
+Journey revenue: grew from $4M to $10M through experimentation and analytics.
+Manual cycle reduction: 60% through agentic LLM pipelines.
+Retention improvement: 12% at 2K Games through time-series and clustering models.
+Sales growth: 7% at 2K Games through A/B testing and post-launch evaluation.
+Targeting accuracy improvement: 13% at Softdatas.
+Ad-hoc request reduction: 40% through self-service dashboards across 5 teams.
+Manual validation reduction: 20% through ML monitoring frameworks at FedEx.
 
 BEHAVIORAL AND CULTURAL
 Vishal is passionate about AI, machine learning, and building production systems that solve real business problems.
 Vishal builds things outside of work including a live RAG chatbot and a full stack IPL fantasy cricket app called Dotball.
-Vishal is a self starter who independently built and deployed a live RAG chatbot and Dotball outside of work.
+Vishal is a self-starter who independently built and deployed a live RAG chatbot and Dotball outside of work.
 Vishal is curious and innovative and independently explores new AI tools and frameworks and builds live projects.
-Vishal takes ownership of his work and owned the analytics roadmap at FedEx independently.
-Vishal has worked cross-functionally partnering with product, finance, operations, marketing, and CRM teams.
+Vishal takes ownership of his work including post-launch monitoring, catching production issues, and iterating on deployed models.
+Vishal has worked cross-functionally partnering with product, finance, operations, marketing, CRM, and CS teams.
 Vishal can communicate technical concepts to non-technical stakeholders having presented ML findings to executive leadership.
-Vishal is collaborative and has consistently partnered with product, engineering, finance, and operations teams.
-Vishal is results driven with measurable outcomes including $50M+ revenue impact, 0.916 AUC-ROC, and 43% CTR improvement.
-Vishal has a growth mindset and is actively pivoting from data analytics into AI and ML roles.
-Vishal has experience mentoring and influencing others by socializing KPI standards across the organization at FedEx.
-Vishal handles ambiguity by defining frameworks and roadmaps from scratch as he did at FedEx and Softdatas.
-Vishal has worked under pressure delivering high stakes ML systems supporting $50M+ revenue decisions at FedEx.
-Vishal is detail oriented and identified and resolved target leakage in the churn model.
-Vishal continuously learns and builds AI projects outside of work.
+Vishal mentors junior analysts on measurement best practices and evaluation frameworks.
+Vishal is results-driven with measurable outcomes including $50M+ revenue impact, AUC-ROC 0.91, F1 0.97, and 60% manual cycle reduction.
+Vishal has a growth mindset and is actively pivoting from data analytics into AI and ML engineering roles.
+Vishal handles ambiguity by defining frameworks and roadmaps from scratch.
 Vishal has delivered technical presentations to executive leadership at FedEx on a monthly cadence.
-Vishal has defined strategy from scratch by owning the analytics roadmap at FedEx.
+Vishal demonstrates system-around-the-model thinking — his work is adopted by teams, catches production issues, and influences upstream decisions.
 
 DEFINITIONS
 RFM stands for Recency, Frequency, and Monetary — the three behavioral features Vishal used to predict customer churn.
 RAG stands for Retrieval Augmented Generation — a technique that grounds LLM answers in custom documents to reduce hallucinations.
 FAISS stands for Facebook AI Similarity Search — a vector database used for fast semantic retrieval.
-BCEWithLogitsLoss is Binary Cross Entropy with Logits Loss used for binary classification with class imbalance weighting in PyTorch.
+HCM stands for Human Capital Management — the domain of workforce data, payroll, and HR systems that Vishal has worked with at scale.
+Agentic workflows are AI pipelines where LLM agents autonomously complete multi-step tasks, a technique Vishal has built and deployed in production.
+MLOps refers to the practices of deploying, monitoring, and iterating on machine learning models in production — an area Vishal has hands-on experience in.
+
+VISHAL'S STORY AND DIFFERENTIATOR
+Most candidates document the model. Vishal documents the system around the model.
+Vishal's work is defined not just by the ML models he builds but by who uses the outputs, what breaks in production, and how the system evolves after launch.
+At FedEx, Vishal owns the SMB commercial data platform — a live pipeline connecting Azure Databricks to Salesforce Data Cloud across 6 enterprise revenue programs driving $50M+ in incremental revenue.
+He built a churn model (AUC-ROC 0.91, 5M+ SMB customers) used daily by CS ops and sales teams — and then caught a CRM sync lag post-launch that would have corrupted the predictions.
+He built agentic LLM pipelines on Azure Databricks — and 6 program teams adopted the outputs, compressing manual analysis cycles by 60%.
+He diagnosed a data quality failure across 150M+ records causing mis-targeted campaigns — and corrected accuracy from 78% to 91% before it reached downstream decisions.
+At 2K Games, he built time-series and clustering models on 10M+ player records — and the product team acted on the results, driving 7% sales growth.
+Vishal's narrative thread across every role is the same: build it, ship it, own what happens after, and fix what breaks in production.
+Vishal is not just technically strong — he thinks about who uses the system, what can go wrong in production, and how to make the output trustworthy enough for teams to adopt it.
 
 WHY HIRE VISHAL
-Yes, you should hire Vishal. He has 7+ years of experience, production ML systems, measurable business impact, and a rare combination of technical depth and business acumen.
-Yes, you should interview Vishal. He has deep technical expertise in PyTorch, deep learning, RAG architecture, and cloud platforms with measurable results.
-Vishal is a strong candidate for any Data Science, AI, Analytics, or Machine Learning role.
-Vishal stands out because he has built production deep learning systems on 3M+ customers driving $50M+ revenue impact with hands-on PyTorch, RAG, and cloud deployment experience.
+Yes, you should hire Vishal. He has 7+ years of experience, production ML and AI systems, measurable business impact, and a rare combination of technical depth and business acumen.
+Vishal stands out because he builds systems that get adopted — his outputs are used by program leads, ops teams, CS teams, and product leadership, not just handed off as reports.
+Vishal has production experience with generative AI, RAG pipelines, agentic workflows, LLM evaluation frameworks, time-series modeling, clustering, A/B testing, and end-to-end ML lifecycle management.
+Vishal has mentored junior analysts and influenced upstream KPI definitions, demonstrating technical leadership beyond individual contribution.
+Vishal is a strong candidate for any Data Science, AI Engineering, Analytics, or Machine Learning role.
