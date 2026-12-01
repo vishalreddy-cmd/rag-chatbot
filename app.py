@@ -98,7 +98,7 @@ def build_chain():
     embeddings = HuggingFaceEmbeddings(model_name="sentence-transformers/all-MiniLM-L6-v2")
     vectorstore = FAISS.from_documents(chunks, embeddings)
     retriever = vectorstore.as_retriever(search_kwargs={"k": 2})
-    llm = ChatGroq(model="llama-3.3-70b-versatile", api_key=GROQ_API_KEY, max_tokens=300)
+    llm = ChatGroq(model="llama-3.1-8b-instant", api_key=GROQ_API_KEY, max_tokens=300)
     prompt = ChatPromptTemplate.from_template("""You are Vishal's AI assistant. Answer in 2-3 sentences. Always say "Vishal" not "he".
 
 Context: {context}
