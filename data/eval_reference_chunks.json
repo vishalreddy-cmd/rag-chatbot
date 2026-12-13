@@ -1,0 +1,1094 @@
+[
+  {
+    "question": "What is Vishal's current job title?",
+    "expected": "Senior Data Analyst",
+    "reference_chunk_ids": [
+      7
+    ],
+    "method": "ambiguous",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Where does Vishal currently work?",
+    "expected": "FedEx",
+    "reference_chunk_ids": [
+      7
+    ],
+    "method": "ambiguous",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "How long has Vishal been at FedEx?",
+    "expected": "2 years",
+    "reference_chunk_ids": [
+      0
+    ],
+    "method": "verbatim",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "How many years of total experience does Vishal have?",
+    "expected": "7+",
+    "reference_chunk_ids": [
+      0
+    ],
+    "method": "ambiguous",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Where is Vishal based?",
+    "expected": "Memphis Tennessee",
+    "reference_chunk_ids": [
+      0
+    ],
+    "method": "token_cover",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Is Vishal authorized to work in the United States?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      0
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Is Vishal open to remote work?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      0
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Is Vishal open to hybrid work?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      0
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Is Vishal open to onsite work?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      0
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Is Vishal open to relocation?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      1
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Is Vishal actively looking for a new role?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      1
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Is Vishal available immediately?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      1
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "What roles is Vishal looking for?",
+    "expected": "Data Science AI and Machine Learning roles",
+    "reference_chunk_ids": [
+      0
+    ],
+    "method": "token_cover",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "What is Vishal's email?",
+    "expected": "imvishalreddy@gmail.com",
+    "reference_chunk_ids": [
+      2
+    ],
+    "method": "token_cover",
+    "answer_coverage": 0.67
+  },
+  {
+    "question": "What is Vishal's LinkedIn?",
+    "expected": "linkedin.com/in/vishalreddydonthiri",
+    "reference_chunk_ids": [
+      2
+    ],
+    "method": "verbatim",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "What is Vishal's GitHub?",
+    "expected": "github.com/vishalreddy-cmd",
+    "reference_chunk_ids": [
+      2
+    ],
+    "method": "verbatim",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "What is Vishal's highest level of education?",
+    "expected": "Master of Science in Business Analytics",
+    "reference_chunk_ids": [
+      2
+    ],
+    "method": "verbatim",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Where did Vishal complete his master's degree?",
+    "expected": "University of Colorado",
+    "reference_chunk_ids": [
+      2
+    ],
+    "method": "verbatim",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "What is Vishal's bachelor's degree in?",
+    "expected": "Computer Science and Engineering",
+    "reference_chunk_ids": [
+      2
+    ],
+    "method": "verbatim",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Where did Vishal complete his bachelor's degree?",
+    "expected": "JNTU",
+    "reference_chunk_ids": [
+      2
+    ],
+    "method": "verbatim",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Should I hire Vishal?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      36
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Should I interview Vishal?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      36
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Is Vishal a good fit for a Data Science role?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      37
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Is Vishal a good fit for an AI Engineer role?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      37
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Is Vishal a good fit for a Machine Learning Engineer role?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      37
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Is Vishal a good fit for a Solutions Engineer role?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      1
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Is Vishal a good fit for a Data Analytics role?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      37
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Does Vishal have the skills for an AI role?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      37
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Does Vishal have production ML experience?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      12,
+      37
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Does Vishal have enterprise scale experience?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      24
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Does Vishal have experience driving business impact with ML?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      10
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Is Vishal a strong candidate for any AI or ML role?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      37
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Does Vishal know Python?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      3
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Does Vishal know SQL?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      3
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Does Vishal know PyTorch?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      3
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Does Vishal know PySpark?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      3
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Does Vishal know LangChain?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      3,
+      4,
+      19
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Does Vishal know FAISS?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      3,
+      19
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Does Vishal know Scikit-learn?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      3
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Does Vishal know Pandas?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      3
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Does Vishal know Tableau?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      4
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Does Vishal know Power BI?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      4
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Does Vishal know Azure?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      3
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Does Vishal know Azure Databricks?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      3
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Does Vishal know Azure ML?",
+    "expected": "Yes",
+    "reference_chunk_ids": [],
+    "method": "unlabeled",
+    "answer_coverage": 0.0
+  },
+  {
+    "question": "Does Vishal know GCP?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      4
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Does Vishal know AWS?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      4
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Does Vishal know Salesforce Data Cloud?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      4
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Does Vishal know Snowflake?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      4
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Does Vishal know Next.js?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      6
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Does Vishal know Firebase?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      6,
+      22
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Does Vishal have deep learning experience?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      0,
+      3
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Does Vishal have machine learning experience?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      0,
+      3
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Does Vishal have RAG experience?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      4
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Does Vishal have LLM experience?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      5,
+      37
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Does Vishal have recommendation system experience?",
+    "expected": "Yes",
+    "reference_chunk_ids": [],
+    "method": "unlabeled",
+    "answer_coverage": 0.0
+  },
+  {
+    "question": "Does Vishal have churn prediction experience?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      11,
+      24
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Does Vishal have A/B testing experience?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      5
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Does Vishal have experimentation framework experience?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      5,
+      24
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Does Vishal have vector search experience?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      3
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Does Vishal have semantic search experience?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      3
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Does Vishal have prompt engineering experience?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      4
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Does Vishal have cloud deployment experience?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      1
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Does Vishal have MLOps experience?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      4
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Does Vishal have full stack development experience?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      6
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Does Vishal have experience with large datasets?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      24
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Does Vishal have experience with ML pipelines at scale?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      9
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Does Vishal have experience building PoCs?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      1
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Does Vishal have experience deploying AI solutions at scale?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      7
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Does Vishal have experience with class imbalance in ML models?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      12
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Does Vishal have experience with feature engineering?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      11
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Does Vishal have experience with model evaluation?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      5
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Does Vishal have experience with ETL pipelines?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      5
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Does Vishal have experience with data validation?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      17
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Does Vishal have experience with neural networks?",
+    "expected": "Yes",
+    "reference_chunk_ids": [],
+    "method": "unlabeled",
+    "answer_coverage": 0.0
+  },
+  {
+    "question": "What is Vishal's most impressive project?",
+    "expected": "Deep learning churn prediction pipeline on 3M+ FedEx customers achieving AUC-ROC of 0.916 F1 of 0.885 and 96% recall tied to $50M+ in annual reactivation revenue",
+    "reference_chunk_ids": [
+      3,
+      9,
+      25
+    ],
+    "method": "token_cover",
+    "answer_coverage": 0.64
+  },
+  {
+    "question": "What AI projects has Vishal built?",
+    "expected": "RAG chatbot using LangChain LLaMA 3.1 and FAISS and a deep learning churn prediction system using PyTorch on Azure Databricks",
+    "reference_chunk_ids": [
+      3,
+      19,
+      25
+    ],
+    "method": "token_cover",
+    "answer_coverage": 0.88
+  },
+  {
+    "question": "What is the live demo link for Vishal's chatbot?",
+    "expected": "rag-chatbot-me.streamlit.app",
+    "reference_chunk_ids": [
+      2
+    ],
+    "method": "ambiguous",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "What metrics did Vishal achieve on the RAG chatbot?",
+    "expected": "0.97 F1 and 0.90 Exact Match",
+    "reference_chunk_ids": [
+      18
+    ],
+    "method": "token_cover",
+    "answer_coverage": 0.83
+  },
+  {
+    "question": "What metrics did Vishal achieve on the churn model?",
+    "expected": "AUC-ROC 0.916 F1 0.885 and 96% recall",
+    "reference_chunk_ids": [
+      25
+    ],
+    "method": "token_cover",
+    "answer_coverage": 0.62
+  },
+  {
+    "question": "What revenue impact has Vishal driven overall?",
+    "expected": "$50M+ in reactivation revenue and $30M+ in incremental revenue",
+    "reference_chunk_ids": [
+      33
+    ],
+    "method": "token_cover",
+    "answer_coverage": 0.6
+  },
+  {
+    "question": "What business impact has Vishal had overall?",
+    "expected": "$50M+ reactivation revenue $30M+ incremental revenue 20% engagement increase and 43% CTR improvement",
+    "reference_chunk_ids": [
+      16,
+      26,
+      33
+    ],
+    "method": "token_cover",
+    "answer_coverage": 0.64
+  },
+  {
+    "question": "What engagement improvements has Vishal driven overall?",
+    "expected": "20% at FedEx and 15% at 2K Games",
+    "reference_chunk_ids": [
+      26
+    ],
+    "method": "token_cover",
+    "answer_coverage": 0.8
+  },
+  {
+    "question": "What retention improvements has Vishal driven overall?",
+    "expected": "12% at 2K Games",
+    "reference_chunk_ids": [
+      23
+    ],
+    "method": "ambiguous",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "What sales growth has Vishal driven overall?",
+    "expected": "7% at 2K Games",
+    "reference_chunk_ids": [
+      26
+    ],
+    "method": "verbatim",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "What reporting improvements has Vishal driven overall?",
+    "expected": "Replaced 5-day manual cycle with same-day dashboards at FedEx and reduced ad-hoc requests by 30% at Softdatas",
+    "reference_chunk_ids": [
+      26
+    ],
+    "method": "token_cover",
+    "answer_coverage": 0.5
+  },
+  {
+    "question": "What scale of data has Vishal worked with overall?",
+    "expected": "100M+ enterprise records 3M+ customer datasets and 10M+ transactional records",
+    "reference_chunk_ids": [],
+    "method": "unlabeled",
+    "answer_coverage": 0.38
+  },
+  {
+    "question": "What targeting improvements has Vishal driven overall?",
+    "expected": "13% at Softdatas",
+    "reference_chunk_ids": [
+      24,
+      26
+    ],
+    "method": "ambiguous",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "What problem did Vishal solve at FedEx with the churn model?",
+    "expected": "Replaced rule-based SQL churn segmentation with deep learning model tied to $50M+ reactivation revenue",
+    "reference_chunk_ids": [
+      3,
+      25
+    ],
+    "method": "token_cover",
+    "answer_coverage": 0.54
+  },
+  {
+    "question": "What is Dotball?",
+    "expected": "Full-stack IPL fantasy cricket web application built with Next.js and Firebase deployed on Vercel",
+    "reference_chunk_ids": [
+      22
+    ],
+    "method": "token_cover",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Why did Vishal choose LLaMA over GPT-4?",
+    "expected": "Full data privacy zero API cost and local inference control",
+    "reference_chunk_ids": [
+      19
+    ],
+    "method": "token_cover",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "What is RFM?",
+    "expected": "Recency Frequency and Monetary",
+    "reference_chunk_ids": [
+      31
+    ],
+    "method": "token_cover",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "What is RAG?",
+    "expected": "Retrieval Augmented Generation",
+    "reference_chunk_ids": [
+      31
+    ],
+    "method": "verbatim",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "What is FAISS?",
+    "expected": "Facebook AI Similarity Search",
+    "reference_chunk_ids": [
+      31
+    ],
+    "method": "verbatim",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "What industries has Vishal worked in?",
+    "expected": "Logistics gaming enterprise software and data services",
+    "reference_chunk_ids": [],
+    "method": "unlabeled",
+    "answer_coverage": 0.33
+  },
+  {
+    "question": "What types of ML models has Vishal built overall?",
+    "expected": "Deep learning churn prediction RAG pipelines recommendation systems and behavioral segmentation models",
+    "reference_chunk_ids": [
+      31,
+      32
+    ],
+    "method": "token_cover",
+    "answer_coverage": 0.64
+  },
+  {
+    "question": "What cloud platforms has Vishal worked with overall?",
+    "expected": "Azure Databricks Azure ML GCP BigQuery and AWS",
+    "reference_chunk_ids": [
+      4,
+      34
+    ],
+    "method": "token_cover",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Where has Vishal worked throughout his career?",
+    "expected": "FedEx Softdatas 2K Games and ValueMomentum",
+    "reference_chunk_ids": [
+      24
+    ],
+    "method": "token_cover",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "What was Vishal's progression throughout his career?",
+    "expected": "Product Analyst to Data Scientist to Data Analyst II to Senior Data Analyst",
+    "reference_chunk_ids": [
+      17
+    ],
+    "method": "token_cover",
+    "answer_coverage": 0.5
+  },
+  {
+    "question": "What is the most recent company Vishal worked at before FedEx?",
+    "expected": "Softdatas",
+    "reference_chunk_ids": [
+      24
+    ],
+    "method": "ambiguous",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Does Vishal have leadership experience?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      37
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Has Vishal worked cross-functionally?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      28
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Has Vishal delivered technical presentations?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      29
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Is Vishal a self starter?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      27
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Does Vishal continuously learn and build?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      27
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Can Vishal communicate technical concepts to non-technical stakeholders?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      28
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Does Vishal take ownership of his work?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      28
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Is Vishal results driven?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      29
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Does Vishal have experience working with stakeholders?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      28
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Does Vishal have experience translating data insights into business decisions?",
+    "expected": "Yes",
+    "reference_chunk_ids": [],
+    "method": "unlabeled",
+    "answer_coverage": 0.0
+  },
+  {
+    "question": "Is Vishal collaborative?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      28
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Does Vishal have a growth mindset?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      29
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "What is Vishal passionate about?",
+    "expected": "AI machine learning and building production systems",
+    "reference_chunk_ids": [
+      27
+    ],
+    "method": "token_cover",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Does Vishal build things outside of work?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      27
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Is Vishal curious and innovative?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      27
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "How does Vishal handle ambiguity?",
+    "expected": "By defining frameworks and roadmaps from scratch",
+    "reference_chunk_ids": [
+      29
+    ],
+    "method": "verbatim",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Has Vishal ever defined strategy from scratch?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      29
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Does Vishal have experience mentoring or influencing others?",
+    "expected": "Yes",
+    "reference_chunk_ids": [
+      28,
+      37
+    ],
+    "method": "reviewed",
+    "answer_coverage": 1.0
+  },
+  {
+    "question": "Is Vishal detail oriented?",
+    "expected": "Yes",
+    "reference_chunk_ids": [],
+    "method": "unlabeled",
+    "answer_coverage": 0.0
+  },
+  {
+    "question": "Does Vishal have experience working under pressure?",
+    "expected": "Yes",
+    "reference_chunk_ids": [],
+    "method": "unlabeled",
+    "answer_coverage": 0.0
+  },
+  {
+    "question": "Has Vishal worked in both technical and business facing roles?",
+    "expected": "Yes",
+    "reference_chunk_ids": [],
+    "method": "unlabeled",
+    "answer_coverage": 0.0
+  }
+]

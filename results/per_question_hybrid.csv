@@ -1,0 +1,122 @@
+question,expected,retrieved_ids,reference_ids,label_method,answer_in_context,hit,reciprocal_rank,id_context_precision,id_context_recall
+What is Vishal's current job title?,Senior Data Analyst,"[35, 29, 0]",[7],ambiguous,1,0,0.0,0.0,0.0
+Where does Vishal currently work?,FedEx,"[0, 27, 28]",[7],ambiguous,1,0,0.0,0.0,0.0
+How long has Vishal been at FedEx?,2 years,"[29, 0, 24]",[0],verbatim,1,1,0.5,0.3333333333333333,1.0
+How many years of total experience does Vishal have?,7+,"[0, 36, 35]",[0],ambiguous,1,1,1.0,0.3333333333333333,1.0
+Where is Vishal based?,Memphis Tennessee,"[0, 1, 29]",[0],token_cover,,1,1.0,0.3333333333333333,1.0
+Is Vishal authorized to work in the United States?,Yes,"[0, 1, 7]",[0],reviewed,,1,1.0,0.3333333333333333,1.0
+Is Vishal open to remote work?,Yes,"[1, 0, 27]",[0],reviewed,,1,0.5,0.3333333333333333,1.0
+Is Vishal open to hybrid work?,Yes,"[1, 0, 27]",[0],reviewed,,1,0.5,0.3333333333333333,1.0
+Is Vishal open to onsite work?,Yes,"[1, 0, 27]",[0],reviewed,,1,0.5,0.3333333333333333,1.0
+Is Vishal open to relocation?,Yes,"[1, 0, 29]",[1],reviewed,,1,1.0,0.3333333333333333,1.0
+Is Vishal actively looking for a new role?,Yes,"[1, 29, 27]",[1],reviewed,,1,1.0,0.3333333333333333,1.0
+Is Vishal available immediately?,Yes,"[1, 0, 29]",[1],reviewed,,1,1.0,0.3333333333333333,1.0
+What roles is Vishal looking for?,Data Science AI and Machine Learning roles,"[1, 29, 0]",[0],token_cover,,1,0.3333333333333333,0.3333333333333333,1.0
+What is Vishal's email?,imvishalreddy@gmail.com,"[2, 0, 33]",[2],token_cover,,1,1.0,0.3333333333333333,1.0
+What is Vishal's LinkedIn?,linkedin.com/in/vishalreddydonthiri,"[2, 33, 27]",[2],verbatim,1,1,1.0,0.3333333333333333,1.0
+What is Vishal's GitHub?,github.com/vishalreddy-cmd,"[2, 1, 29]",[2],verbatim,1,1,1.0,0.3333333333333333,1.0
+What is Vishal's highest level of education?,Master of Science in Business Analytics,"[0, 35, 3]",[2],verbatim,0,0,0.0,0.0,0.0
+Where did Vishal complete his master's degree?,University of Colorado,"[2, 1, 3]",[2],verbatim,1,1,1.0,0.3333333333333333,1.0
+What is Vishal's bachelor's degree in?,Computer Science and Engineering,"[2, 0, 3]",[2],verbatim,1,1,1.0,0.3333333333333333,1.0
+Where did Vishal complete his bachelor's degree?,JNTU,"[2, 1, 3]",[2],verbatim,1,1,1.0,0.3333333333333333,1.0
+Should I hire Vishal?,Yes,"[36, 1, 2]",[36],reviewed,,1,1.0,0.3333333333333333,1.0
+Should I interview Vishal?,Yes,"[36, 1, 2]",[36],reviewed,,1,1.0,0.3333333333333333,1.0
+Is Vishal a good fit for a Data Science role?,Yes,"[0, 37, 1]",[37],reviewed,,1,0.5,0.3333333333333333,1.0
+Is Vishal a good fit for an AI Engineer role?,Yes,"[37, 1, 0]",[37],reviewed,,1,1.0,0.3333333333333333,1.0
+Is Vishal a good fit for a Machine Learning Engineer role?,Yes,"[37, 0, 1]",[37],reviewed,,1,1.0,0.3333333333333333,1.0
+Is Vishal a good fit for a Solutions Engineer role?,Yes,"[1, 0, 37]",[1],reviewed,,1,1.0,0.3333333333333333,1.0
+Is Vishal a good fit for a Data Analytics role?,Yes,"[0, 29, 37]",[37],reviewed,,1,0.3333333333333333,0.3333333333333333,1.0
+Does Vishal have the skills for an AI role?,Yes,"[37, 3, 0]",[37],reviewed,,1,1.0,0.3333333333333333,1.0
+Does Vishal have production ML experience?,Yes,"[37, 36, 28]","[12, 37]",reviewed,,1,1.0,0.3333333333333333,0.5
+Does Vishal have enterprise scale experience?,Yes,"[0, 1, 29]",[24],reviewed,,0,0.0,0.0,0.0
+Does Vishal have experience driving business impact with ML?,Yes,"[10, 36, 29]",[10],reviewed,,1,1.0,0.3333333333333333,1.0
+Is Vishal a strong candidate for any AI or ML role?,Yes,"[37, 1, 0]",[37],reviewed,,1,1.0,0.3333333333333333,1.0
+Does Vishal know Python?,Yes,"[3, 16, 2]",[3],reviewed,,1,1.0,0.3333333333333333,1.0
+Does Vishal know SQL?,Yes,"[3, 17, 13]",[3],reviewed,,1,1.0,0.3333333333333333,1.0
+Does Vishal know PyTorch?,Yes,"[3, 2, 0]",[3],reviewed,,1,1.0,0.3333333333333333,1.0
+Does Vishal know PySpark?,Yes,"[3, 0, 2]",[3],reviewed,,1,1.0,0.3333333333333333,1.0
+Does Vishal know LangChain?,Yes,"[3, 1, 0]","[3, 4, 19]",reviewed,,1,1.0,0.3333333333333333,0.3333333333333333
+Does Vishal know FAISS?,Yes,"[3, 1, 36]","[3, 19]",reviewed,,1,1.0,0.3333333333333333,0.5
+Does Vishal know Scikit-learn?,Yes,"[3, 2, 0]",[3],reviewed,,1,1.0,0.3333333333333333,1.0
+Does Vishal know Pandas?,Yes,"[3, 2, 0]",[3],reviewed,,1,1.0,0.3333333333333333,1.0
+Does Vishal know Tableau?,Yes,"[3, 0, 13]",[4],reviewed,,0,0.0,0.0,0.0
+Does Vishal know Power BI?,Yes,"[2, 0, 1]",[4],reviewed,,0,0.0,0.0,0.0
+Does Vishal know Azure?,Yes,"[3, 5, 33]",[3],reviewed,,1,1.0,0.3333333333333333,1.0
+Does Vishal know Azure Databricks?,Yes,"[5, 33, 9]",[3],reviewed,,0,0.0,0.0,0.0
+Does Vishal know Azure ML?,Yes,"[3, 33, 5]",[],unlabeled,,,,,
+Does Vishal know GCP?,Yes,"[1, 4, 0]",[4],reviewed,,1,0.5,0.3333333333333333,1.0
+Does Vishal know AWS?,Yes,"[0, 4, 1]",[4],reviewed,,1,0.5,0.3333333333333333,1.0
+Does Vishal know Salesforce Data Cloud?,Yes,"[33, 4, 3]",[4],reviewed,,1,0.5,0.3333333333333333,1.0
+Does Vishal know Snowflake?,Yes,"[3, 2, 0]",[4],reviewed,,0,0.0,0.0,0.0
+Does Vishal know Next.js?,Yes,"[6, 2, 1]",[6],reviewed,,1,1.0,0.3333333333333333,1.0
+Does Vishal know Firebase?,Yes,"[6, 2, 0]","[6, 22]",reviewed,,1,1.0,0.3333333333333333,0.5
+Does Vishal have deep learning experience?,Yes,"[0, 37, 3]","[0, 3]",reviewed,,1,1.0,0.6666666666666666,1.0
+Does Vishal have machine learning experience?,Yes,"[37, 0, 3]","[0, 3]",reviewed,,1,0.5,0.6666666666666666,1.0
+Does Vishal have RAG experience?,Yes,"[27, 18, 37]",[4],reviewed,,0,0.0,0.0,0.0
+Does Vishal have LLM experience?,Yes,"[37, 7, 6]","[5, 37]",reviewed,,1,1.0,0.3333333333333333,0.5
+Does Vishal have recommendation system experience?,Yes,"[0, 1, 6]",[],unlabeled,,,,,
+Does Vishal have churn prediction experience?,Yes,"[24, 0, 29]","[11, 24]",reviewed,,1,1.0,0.3333333333333333,0.5
+Does Vishal have A/B testing experience?,Yes,"[37, 1, 0]",[5],reviewed,,0,0.0,0.0,0.0
+Does Vishal have experimentation framework experience?,Yes,"[1, 6, 0]","[5, 24]",reviewed,,0,0.0,0.0,0.0
+Does Vishal have vector search experience?,Yes,"[3, 19, 6]",[3],reviewed,,1,1.0,0.3333333333333333,1.0
+Does Vishal have semantic search experience?,Yes,"[3, 21, 19]",[3],reviewed,,1,1.0,0.3333333333333333,1.0
+Does Vishal have prompt engineering experience?,Yes,"[0, 29, 37]",[4],reviewed,,0,0.0,0.0,0.0
+Does Vishal have cloud deployment experience?,Yes,"[4, 1, 33]",[1],reviewed,,1,0.5,0.3333333333333333,1.0
+Does Vishal have MLOps experience?,Yes,"[4, 1, 37]",[4],reviewed,,1,1.0,0.3333333333333333,1.0
+Does Vishal have full stack development experience?,Yes,"[6, 27, 1]",[6],reviewed,,1,1.0,0.3333333333333333,1.0
+Does Vishal have experience with large datasets?,Yes,"[6, 3, 0]",[24],reviewed,,0,0.0,0.0,0.0
+Does Vishal have experience with ML pipelines at scale?,Yes,"[4, 37, 5]",[9],reviewed,,0,0.0,0.0,0.0
+Does Vishal have experience building PoCs?,Yes,"[1, 27, 6]",[1],reviewed,,1,1.0,0.3333333333333333,1.0
+Does Vishal have experience deploying AI solutions at scale?,Yes,"[1, 37, 0]",[7],reviewed,,0,0.0,0.0,0.0
+Does Vishal have experience with class imbalance in ML models?,Yes,"[12, 33, 23]",[12],reviewed,,1,1.0,0.3333333333333333,1.0
+Does Vishal have experience with feature engineering?,Yes,"[37, 0, 29]",[11],reviewed,,0,0.0,0.0,0.0
+Does Vishal have experience with model evaluation?,Yes,"[37, 28, 29]",[5],reviewed,,0,0.0,0.0,0.0
+Does Vishal have experience with ETL pipelines?,Yes,"[4, 5, 37]",[5],reviewed,,1,0.5,0.3333333333333333,1.0
+Does Vishal have experience with data validation?,Yes,"[17, 8, 0]",[17],reviewed,,1,1.0,0.3333333333333333,1.0
+Does Vishal have experience with neural networks?,Yes,"[0, 37, 6]",[],unlabeled,,,,,
+What is Vishal's most impressive project?,Deep learning churn prediction pipeline on 3M+ FedEx customers achieving AUC-ROC of 0.916 F1 of 0.885 and 96% recall tied to $50M+ in annual reactivation revenue,"[35, 3, 1]","[3, 9, 25]",token_cover,,1,0.5,0.3333333333333333,0.3333333333333333
+What AI projects has Vishal built?,RAG chatbot using LangChain LLaMA 3.1 and FAISS and a deep learning churn prediction system using PyTorch on Azure Databricks,"[27, 37, 35]","[3, 19, 25]",token_cover,,0,0.0,0.0,0.0
+What is the live demo link for Vishal's chatbot?,rag-chatbot-me.streamlit.app,"[2, 27, 18]",[2],ambiguous,1,1,1.0,0.3333333333333333,1.0
+What metrics did Vishal achieve on the RAG chatbot?,0.97 F1 and 0.90 Exact Match,"[18, 2, 27]",[18],token_cover,,1,1.0,0.3333333333333333,1.0
+What metrics did Vishal achieve on the churn model?,AUC-ROC 0.916 F1 0.885 and 96% recall,"[35, 24, 33]",[25],token_cover,,0,0.0,0.0,0.0
+What revenue impact has Vishal driven overall?,$50M+ in reactivation revenue and $30M+ in incremental revenue,"[10, 23, 29]",[33],token_cover,,0,0.0,0.0,0.0
+What business impact has Vishal had overall?,$50M+ reactivation revenue $30M+ incremental revenue 20% engagement increase and 43% CTR improvement,"[10, 29, 23]","[16, 26, 33]",token_cover,,0,0.0,0.0,0.0
+What engagement improvements has Vishal driven overall?,20% at FedEx and 15% at 2K Games,"[29, 35, 10]",[26],token_cover,,0,0.0,0.0,0.0
+What retention improvements has Vishal driven overall?,12% at 2K Games,"[29, 35, 10]",[23],ambiguous,0,0,0.0,0.0,0.0
+What sales growth has Vishal driven overall?,7% at 2K Games,"[35, 24, 29]",[26],verbatim,0,0,0.0,0.0,0.0
+What reporting improvements has Vishal driven overall?,Replaced 5-day manual cycle with same-day dashboards at FedEx and reduced ad-hoc requests by 30% at Softdatas,"[29, 35, 24]",[26],token_cover,,0,0.0,0.0,0.0
+What scale of data has Vishal worked with overall?,100M+ enterprise records 3M+ customer datasets and 10M+ transactional records,"[35, 33, 24]",[],unlabeled,,,,,
+What targeting improvements has Vishal driven overall?,13% at Softdatas,"[29, 35, 24]","[24, 26]",ambiguous,1,1,0.3333333333333333,0.3333333333333333,0.5
+What problem did Vishal solve at FedEx with the churn model?,Replaced rule-based SQL churn segmentation with deep learning model tied to $50M+ reactivation revenue,"[11, 24, 33]","[3, 25]",token_cover,,0,0.0,0.0,0.0
+What is Dotball?,Full-stack IPL fantasy cricket web application built with Next.js and Firebase deployed on Vercel,"[22, 27, 35]",[22],token_cover,,1,1.0,0.3333333333333333,1.0
+Why did Vishal choose LLaMA over GPT-4?,Full data privacy zero API cost and local inference control,"[19, 36, 18]",[19],token_cover,,1,1.0,0.3333333333333333,1.0
+What is RFM?,Recency Frequency and Monetary,"[31, 11, 35]",[31],token_cover,,1,1.0,0.3333333333333333,1.0
+What is RAG?,Retrieval Augmented Generation,"[18, 2, 27]",[31],verbatim,0,0,0.0,0.0,0.0
+What is FAISS?,Facebook AI Similarity Search,"[31, 21, 3]",[31],verbatim,1,1,1.0,0.3333333333333333,1.0
+What industries has Vishal worked in?,Logistics gaming enterprise software and data services,"[35, 0, 28]",[],unlabeled,,,,,
+What types of ML models has Vishal built overall?,Deep learning churn prediction RAG pipelines recommendation systems and behavioral segmentation models,"[33, 28, 12]","[31, 32]",token_cover,,0,0.0,0.0,0.0
+What cloud platforms has Vishal worked with overall?,Azure Databricks Azure ML GCP BigQuery and AWS,"[33, 3, 4]","[4, 34]",token_cover,,1,0.3333333333333333,0.3333333333333333,0.5
+Where has Vishal worked throughout his career?,FedEx Softdatas 2K Games and ValueMomentum,"[1, 36, 28]",[24],token_cover,,0,0.0,0.0,0.0
+What was Vishal's progression throughout his career?,Product Analyst to Data Scientist to Data Analyst II to Senior Data Analyst,"[35, 1, 28]",[17],token_cover,,0,0.0,0.0,0.0
+What is the most recent company Vishal worked at before FedEx?,Softdatas,"[0, 24, 29]",[24],ambiguous,1,1,0.5,0.3333333333333333,1.0
+Does Vishal have leadership experience?,Yes,"[36, 37, 28]",[37],reviewed,,1,0.5,0.3333333333333333,1.0
+Has Vishal worked cross-functionally?,Yes,"[28, 24, 6]",[28],reviewed,,1,1.0,0.3333333333333333,1.0
+Has Vishal delivered technical presentations?,Yes,"[28, 29, 1]",[29],reviewed,,1,0.5,0.3333333333333333,1.0
+Is Vishal a self starter?,Yes,"[27, 29, 1]",[27],reviewed,,1,1.0,0.3333333333333333,1.0
+Does Vishal continuously learn and build?,Yes,"[29, 35, 3]",[27],reviewed,,0,0.0,0.0,0.0
+Can Vishal communicate technical concepts to non-technical stakeholders?,Yes,"[28, 29, 37]",[28],reviewed,,1,1.0,0.3333333333333333,1.0
+Does Vishal take ownership of his work?,Yes,"[28, 36, 1]",[28],reviewed,,1,1.0,0.3333333333333333,1.0
+Is Vishal results driven?,Yes,"[29, 35, 10]",[29],reviewed,,1,1.0,0.3333333333333333,1.0
+Does Vishal have experience working with stakeholders?,Yes,"[28, 6, 0]",[28],reviewed,,1,1.0,0.3333333333333333,1.0
+Does Vishal have experience translating data insights into business decisions?,Yes,"[29, 13, 0]",[],unlabeled,,,,,
+Is Vishal collaborative?,Yes,"[1, 29, 0]",[28],reviewed,,0,0.0,0.0,0.0
+Does Vishal have a growth mindset?,Yes,"[29, 35, 24]",[29],reviewed,,1,1.0,0.3333333333333333,1.0
+What is Vishal passionate about?,AI machine learning and building production systems,"[27, 1, 35]",[27],token_cover,,1,1.0,0.3333333333333333,1.0
+Does Vishal build things outside of work?,Yes,"[27, 36, 28]",[27],reviewed,,1,1.0,0.3333333333333333,1.0
+Is Vishal curious and innovative?,Yes,"[29, 27, 1]",[27],reviewed,,1,0.5,0.3333333333333333,1.0
+How does Vishal handle ambiguity?,By defining frameworks and roadmaps from scratch,"[29, 35, 1]",[29],verbatim,1,1,1.0,0.3333333333333333,1.0
+Has Vishal ever defined strategy from scratch?,Yes,"[29, 28, 18]",[29],reviewed,,1,1.0,0.3333333333333333,1.0
+Does Vishal have experience mentoring or influencing others?,Yes,"[37, 0, 1]","[28, 37]",reviewed,,1,1.0,0.3333333333333333,0.5
+Is Vishal detail oriented?,Yes,"[1, 29, 0]",[],unlabeled,,,,,
+Does Vishal have experience working under pressure?,Yes,"[1, 6, 0]",[],unlabeled,,,,,
+Has Vishal worked in both technical and business facing roles?,Yes,"[36, 28, 1]",[],unlabeled,,,,,

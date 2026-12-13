@@ -2,14 +2,11 @@ import os
 from dotenv import load_dotenv
 load_dotenv()
 import streamlit as st
-from langchain_community.document_loaders import TextLoader
-from langchain_text_splitters import RecursiveCharacterTextSplitter
-from langchain_community.embeddings import HuggingFaceEmbeddings
-from langchain_community.vectorstores import FAISS
 from langchain_groq import ChatGroq
 from langchain_core.prompts import ChatPromptTemplate
 from langchain_core.output_parsers import StrOutputParser
 from langchain_core.runnables import RunnablePassthrough
+from rag_pipeline import build_retriever, build_vectorstore, format_docs, load_chunks
 
 st.set_page_config(page_title="Ask Vishal's AI", page_icon="🤖", layout="centered")
 
@@ -76,7 +73,7 @@ st.markdown("""
 st.markdown("""
 <div class="title-block">
     <h1>🤖 Ask Vishal's AI</h1>
-    <p>Powered by LLaMA 3 · RAG · FAISS &nbsp;|&nbsp; Ask me anything about Vishal's experience, skills, and projects.</p>
+    <p>Powered by RAG · Hybrid search (BM25 + FAISS + reranker) &nbsp;|&nbsp; Ask me anything about Vishal's experience, skills, and projects.</p>
 </div>
 """, unsafe_allow_html=True)
 
@@ -91,13 +88,10 @@ if not GROQ_API_KEY:
 
 @st.cache_resource
 def build_chain():
-    loader = TextLoader("data/your_document.txt")
-    docs = loader.load()
-    splitter = RecursiveCharacterTextSplitter(chunk_size=500, chunk_overlap=50)
-    chunks = splitter.split_documents(docs)
-    embeddings = HuggingFaceEmbeddings(model_name="sentence-transformers/all-MiniLM-L6-v2")
-    vectorstore = FAISS.from_documents(chunks, embeddings)
-    retriever = vectorstore.as_retriever(search_kwargs={"k": 2})
+    chunks = load_chunks()
+    vectorstore = build_vectorstore(chunks)
+    # Hybrid search: BM25 + FAISS fused with RRF, then a cross-encoder reranker (see rag_pipeline.py)
+    retriever = build_retriever("hybrid_rerank", chunks, vectorstore)
     llm = ChatGroq(model="openai/gpt-oss-120b", api_key=GROQ_API_KEY, max_tokens=300)
     prompt = ChatPromptTemplate.from_template("""You are Vishal's AI assistant. Answer in 2-3 sentences. Always say "Vishal" not "he".
 
@@ -107,7 +101,7 @@ Question: {question}
 
 Answer:""")
     chain = (
-        {"context": retriever, "question": RunnablePassthrough()}
+        {"context": retriever | format_docs, "question": RunnablePassthrough()}
         | prompt
         | llm
         | StrOutputParser()

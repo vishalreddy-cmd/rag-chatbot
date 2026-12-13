@@ -7,3 +7,5 @@ faiss-cpu
 sentence-transformers
 streamlit
 groq
+rank_bm25
+python-dotenv

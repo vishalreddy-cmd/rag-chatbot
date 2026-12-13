@@ -1,0 +1,240 @@
+{
+  "_about": "Hand-reviewed support phrases for yes/no questions. A question's reference chunks are the chunks containing any of its phrases. An empty list means the knowledge base has no line that directly supports the answer, so it is left out of ID metrics.",
+  "Is Vishal authorized to work in the United States?": [
+    "authorized to work in the United States"
+  ],
+  "Is Vishal open to remote work?": [
+    "open to remote, hybrid, and onsite"
+  ],
+  "Is Vishal open to hybrid work?": [
+    "open to remote, hybrid, and onsite"
+  ],
+  "Is Vishal open to onsite work?": [
+    "open to remote, hybrid, and onsite"
+  ],
+  "Is Vishal open to relocation?": [
+    "open to relocation"
+  ],
+  "Is Vishal actively looking for a new role?": [
+    "actively interviewing"
+  ],
+  "Is Vishal available immediately?": [
+    "available immediately"
+  ],
+  "Should I hire Vishal?": [
+    "you should hire Vishal"
+  ],
+  "Should I interview Vishal?": [
+    "you should hire Vishal"
+  ],
+  "Is Vishal a good fit for a Data Science role?": [
+    "strong candidate for any Data Science"
+  ],
+  "Is Vishal a good fit for an AI Engineer role?": [
+    "strong candidate for any Data Science, AI Engineering"
+  ],
+  "Is Vishal a good fit for a Machine Learning Engineer role?": [
+    "or Machine Learning role"
+  ],
+  "Is Vishal a good fit for a Solutions Engineer role?": [
+    "strong fit for Solutions Engineer"
+  ],
+  "Is Vishal a good fit for a Data Analytics role?": [
+    "AI Engineering, Analytics, or Machine Learning role"
+  ],
+  "Does Vishal have the skills for an AI role?": [
+    "strong candidate for any Data Science, AI Engineering"
+  ],
+  "Does Vishal have production ML experience?": [
+    "production ML models",
+    "has production experience with generative AI"
+  ],
+  "Does Vishal have enterprise scale experience?": [
+    "150M+ workforce records at FedEx"
+  ],
+  "Does Vishal have experience driving business impact with ML?": [
+    "revenue impact through production ML"
+  ],
+  "Is Vishal a strong candidate for any AI or ML role?": [
+    "strong candidate for any Data Science"
+  ],
+  "Does Vishal know Python?": [
+    "Vishal uses Python for machine learning"
+  ],
+  "Does Vishal know SQL?": [
+    "primary language is SQL"
+  ],
+  "Does Vishal know PyTorch?": [
+    "Python libraries include PyTorch"
+  ],
+  "Does Vishal know PySpark?": [
+    "Python libraries include PyTorch, PySpark"
+  ],
+  "Does Vishal know LangChain?": [
+    "Python libraries include PyTorch",
+    "RAG pipeline experience using LangChain",
+    "used LangChain for orchestration"
+  ],
+  "Does Vishal know FAISS?": [
+    "knows FAISS for vector search",
+    "used FAISS for vector storage"
+  ],
+  "Does Vishal know Scikit-learn?": [
+    "Python libraries include PyTorch"
+  ],
+  "Does Vishal know Pandas?": [
+    "Python libraries include PyTorch"
+  ],
+  "Does Vishal know Tableau?": [
+    "BI tools include Tableau"
+  ],
+  "Does Vishal know Power BI?": [
+    "BI tools include Tableau and Power BI"
+  ],
+  "Does Vishal know Azure?": [
+    "Azure Databricks and Microsoft Azure as his primary cloud"
+  ],
+  "Does Vishal know Azure Databricks?": [
+    "Azure Databricks and Microsoft Azure as his primary cloud"
+  ],
+  "Does Vishal know GCP?": [
+    "experience with AWS, GCP"
+  ],
+  "Does Vishal know AWS?": [
+    "experience with AWS, GCP"
+  ],
+  "Does Vishal know Salesforce Data Cloud?": [
+    "knows Salesforce Data Cloud"
+  ],
+  "Does Vishal know Snowflake?": [
+    "Salesforce Data Cloud and Snowflake"
+  ],
+  "Does Vishal know Next.js?": [
+    "full stack development experience using Next.js"
+  ],
+  "Does Vishal know Firebase?": [
+    "using Next.js and Firebase"
+  ],
+  "Does Vishal have deep learning experience?": [
+    "machine learning, deep learning"
+  ],
+  "Does Vishal have machine learning experience?": [
+    "machine learning, deep learning"
+  ],
+  "Does Vishal have RAG experience?": [
+    "RAG pipeline experience using LangChain"
+  ],
+  "Does Vishal have LLM experience?": [
+    "agent-based LLM pipelines",
+    "has production experience with generative AI"
+  ],
+  "Does Vishal have churn prediction experience?": [
+    "churn prediction",
+    "production machine learning churn model"
+  ],
+  "Does Vishal have A/B testing experience?": [
+    "experience with A/B testing"
+  ],
+  "Does Vishal have experimentation framework experience?": [
+    "controlled experimentation frameworks",
+    "experience with A/B testing"
+  ],
+  "Does Vishal have vector search experience?": [
+    "knows FAISS for vector search"
+  ],
+  "Does Vishal have semantic search experience?": [
+    "knows FAISS for vector search and semantic retrieval"
+  ],
+  "Does Vishal have prompt engineering experience?": [
+    "prompt engineering and RAG pipeline experience"
+  ],
+  "Does Vishal have cloud deployment experience?": [
+    "PoC building, cloud deployment"
+  ],
+  "Does Vishal have MLOps experience?": [
+    "MLOps experience building"
+  ],
+  "Does Vishal have full stack development experience?": [
+    "full stack development experience"
+  ],
+  "Does Vishal have experience with large datasets?": [
+    "150M+ workforce records at FedEx, 5M+ SMB customers"
+  ],
+  "Does Vishal have experience with ML pipelines at scale?": [
+    "end-to-end ML pipeline from design to deployment"
+  ],
+  "Does Vishal have experience building PoCs?": [
+    "PoC building"
+  ],
+  "Does Vishal have experience deploying AI solutions at scale?": [
+    "deployed generative AI and agentic workflows"
+  ],
+  "Does Vishal have experience with class imbalance in ML models?": [
+    "class imbalance and threshold optimization"
+  ],
+  "Does Vishal have experience with feature engineering?": [
+    "engineered 15 RFM behavioral features"
+  ],
+  "Does Vishal have experience with model evaluation?": [
+    "evaluation framework experience for LLM outputs"
+  ],
+  "Does Vishal have experience with ETL pipelines?": [
+    "ETL pipeline experience"
+  ],
+  "Does Vishal have experience with data validation?": [
+    "SQL-based data validation frameworks"
+  ],
+  "Does Vishal have leadership experience?": [
+    "demonstrating technical leadership"
+  ],
+  "Has Vishal worked cross-functionally?": [
+    "worked cross-functionally"
+  ],
+  "Has Vishal delivered technical presentations?": [
+    "delivered technical presentations"
+  ],
+  "Is Vishal a self starter?": [
+    "self-starter"
+  ],
+  "Does Vishal continuously learn and build?": [
+    "independently explores new AI tools"
+  ],
+  "Can Vishal communicate technical concepts to non-technical stakeholders?": [
+    "communicate technical concepts to non-technical"
+  ],
+  "Does Vishal take ownership of his work?": [
+    "takes ownership of his work"
+  ],
+  "Is Vishal results driven?": [
+    "results-driven"
+  ],
+  "Does Vishal have experience working with stakeholders?": [
+    "non-technical stakeholders"
+  ],
+  "Is Vishal collaborative?": [
+    "worked cross-functionally"
+  ],
+  "Does Vishal have a growth mindset?": [
+    "growth mindset"
+  ],
+  "Does Vishal build things outside of work?": [
+    "builds things outside of work"
+  ],
+  "Is Vishal curious and innovative?": [
+    "curious and innovative"
+  ],
+  "Has Vishal ever defined strategy from scratch?": [
+    "defining frameworks and roadmaps from scratch"
+  ],
+  "Does Vishal have experience mentoring or influencing others?": [
+    "mentors junior analysts",
+    "mentored junior analysts and influenced"
+  ],
+  "Does Vishal know Azure ML?": [],
+  "Does Vishal have recommendation system experience?": [],
+  "Does Vishal have experience with neural networks?": [],
+  "Does Vishal have experience translating data insights into business decisions?": [],
+  "Is Vishal detail oriented?": [],
+  "Does Vishal have experience working under pressure?": [],
+  "Has Vishal worked in both technical and business facing roles?": []
+}
